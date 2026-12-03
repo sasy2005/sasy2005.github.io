@@ -30,7 +30,7 @@
         "data": "2027-04-05",
         "ora": "14:30",
         "tipo": "esame orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -65,7 +65,7 @@
         "data": "2027-04-07",
         "ora": "08:30",
         "tipo": "esame scritto-orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -116,7 +116,7 @@
         "data": "2027-04-05",
         "ora": "08:30",
         "tipo": "esame scritto-orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -151,7 +151,7 @@
         "data": "2027-04-09",
         "ora": "08:30",
         "tipo": "esame scritto-orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -186,7 +186,7 @@
         "data": "2027-04-08",
         "ora": "13:30",
         "tipo": "esame scritto-orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -221,7 +221,7 @@
         "data": "2027-04-05",
         "ora": "14:30",
         "tipo": "esame scritto",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -256,7 +256,7 @@
         "data": "2027-04-06",
         "ora": "08:30",
         "tipo": "esame scritto-orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -291,7 +291,7 @@
         "data": "2027-04-06",
         "ora": "08:30",
         "tipo": "esame scritto-orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -340,7 +340,7 @@
         "data": "2027-04-06",
         "ora": "13:30",
         "tipo": "esame scritto",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -369,13 +369,13 @@
         "data": "2027-02-17",
         "ora": "08:30",
         "tipo": "esame scritto",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       },
       {
         "data": "2027-04-09",
         "ora": "13:30",
         "tipo": "esame scritto",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
@@ -410,7 +410,7 @@
         "data": "2027-04-08",
         "ora": "08:30",
         "tipo": "esame scritto-orale",
-        "aula": "aula virtuale"
+        "aula": "aula da definire"
       }
     ]
   },
